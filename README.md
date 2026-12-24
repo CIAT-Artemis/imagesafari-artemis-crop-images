@@ -60,6 +60,11 @@ segmentation**, **scribble**, **object detection**, and **instance
 segmentation** (object detection currently for common bean only). Finger millet
 and lentil have imagery but no published annotation sets.
 
+An expert-reviewed benchmark subset used for inter-annotator agreement
+assessment (Section 5.2 of the data descriptor) is **not included** in the
+current public release. The public release contains standard-track annotations
+only.
+
 ## Public access
 
 | Asset | Location | Notes |
