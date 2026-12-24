@@ -17,10 +17,20 @@ inventory including image and instance counts.
 
 ### `plant_stand_object_detection`
 
-The cowpea `plant_stand_object_detection` annotation set was collected during
-the pre-release period but was **retired from published documentation** in
-v1.0.0 because annotation coverage was incomplete and the set did not pass
-the quality-control threshold applied to the published inventory.
+The cowpea `plant_stand_object_detection` annotation set was **retired from
+published documentation** in v1.0.0. At the time of the final 2026-09-11
+inventory, the COCO annotation files were present in the bucket but the images
+they referenced were missing — the annotations could not be matched to their
+source images. The set was therefore excluded from the published inventory.
+
+The published cowpea plant stand annotations are at the standard-track path:
+
+```
+s3://alliance-artemis-imagesafari/Artemis/cowpea/annotations/standard/object_detection/cowpea_plant_stand/
+```
+
+This set contains **2,132 annotated images** and **33,096 annotation instances**
+and is part of the official v1.0.0 release.
 
 The underlying annotation files may still be present in the S3 bucket at:
 
