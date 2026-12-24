@@ -254,6 +254,9 @@ The following materials are not included:
 
 - Files rejected during curation because they were corrupted, exact
   duplicates, empty, or identified as off-type or wrong-crop images
+- The expert-reviewed benchmark subset used for inter-annotator agreement
+  assessment in the data descriptor (Section 5.2). Only standard-track
+  annotations are included in the public release.
 
 ## Accessing the data
 

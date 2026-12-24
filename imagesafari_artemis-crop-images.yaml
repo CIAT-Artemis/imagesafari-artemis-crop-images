@@ -67,7 +67,9 @@ Resources:
     Region: us-west-2
     Type: S3 Bucket
     Explore:
-      - '[Browse Bucket](https://alliance-artemis-imagesafari.s3.amazonaws.com/index.html#Artemis/)'
+      - '[Browse Bucket](https://alliance-artemis-imagesafari.s3.us-west-2.amazonaws.com/index.html#Artemis/)'
+      - '[List Artemis prefix](https://alliance-artemis-imagesafari.s3.us-west-2.amazonaws.com/?prefix=Artemis/)'
+      - '[Sample Artemis image](https://alliance-artemis-imagesafari.s3.us-west-2.amazonaws.com/Artemis/common-bean/images/ciat-arusha/alta-sopdevelopment/2023--tza--jun/2023-01-16/101/1673857530470265.jpg)'
   - Description: >
       Image Safari diversity-driven crop images (6,081,555 images, 18 crops)
       across nine countries in sub-Saharan Africa. Annotations are published for
@@ -81,7 +83,9 @@ Resources:
     Region: us-west-2
     Type: S3 Bucket
     Explore:
-      - '[Browse Bucket](https://alliance-artemis-imagesafari.s3.amazonaws.com/index.html#ImageSafari/)'
+      - '[Browse Bucket](https://alliance-artemis-imagesafari.s3.us-west-2.amazonaws.com/index.html#ImageSafari/)'
+      - '[List ImageSafari prefix](https://alliance-artemis-imagesafari.s3.us-west-2.amazonaws.com/?prefix=ImageSafari/)'
+      - '[Sample Image Safari image](https://alliance-artemis-imagesafari.s3.us-west-2.amazonaws.com/ImageSafari/banana/images/iita-kampala/2025-06-18/01a408071265f27d79c0518db721f1dd2a433e7877affce40ed503105364e4d0.jpg)'
   - Description: Notifications for new Artemis and Image Safari data
     ARN: arn:aws:sns:us-west-2:066107820359:alliance-artemis-imagesafari-object_created
     Region: us-west-2

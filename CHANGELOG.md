@@ -4,7 +4,17 @@ All notable changes to public releases of *Artemis and Image Safari - Crop
 Imagery Datasets Spanning Globally Critical Crop Species* are documented in
 this file.
 
-## [Unreleased]
+## [1.0.0] - 2026-12-24
+
+### Added
+
+- Initial public release (7,469,218 images), comprising Artemis (1,387,663
+  images, four crops) and Image Safari (6,081,555 images, 18 crops).
+- Annotated subset of 40,558 images (10,887 Artemis; 29,671 Image Safari) with
+  instance segmentation, object detection, semantic segmentation, point, and
+  scribble labels.
+- Predefined evaluation splits stratified by location, acquisition method,
+  date, and growth stage.
 
 ### Documentation
 
@@ -34,15 +44,3 @@ this file.
 - Keep the released-data variable dictionary and metadata validation report
   (sidecar coverage, model-output provenance) and align remaining docs to the
   final annotation inventory.
-
-## [1.0.0] - TBD
-
-### Added
-
-- Initial public release (7,469,218 images), comprising Artemis (1,387,663
-  images, four crops) and Image Safari (6,081,555 images, 18 crops).
-- Annotated subset of 40,558 images (10,887 Artemis; 29,671 Image Safari) with
-  instance segmentation, object detection, semantic segmentation, point, and
-  scribble labels.
-- Predefined evaluation splits stratified by location, acquisition method,
-  date, and growth stage.
